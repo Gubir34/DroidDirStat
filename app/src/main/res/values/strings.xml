@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">DroidDirStat</string>
+
+    <!-- Home -->
+    <string name="access_title">All files access needed</string>
+    <string name="access_text">To measure every folder, DroidDirStat needs permission to read all files. Nothing leaves your phone: there is no internet permission at all.</string>
+    <string name="grant_access">Grant access</string>
+    <string name="scan">Scan</string>
+    <string name="scan_folder">Scan a folder</string>
+    <string name="other_path">Other folder</string>
+    <string name="volume_usage">%1$s of %2$s used · %3$s free</string>
+    <string name="home_hint">Tap a box in the treemap to select it, double-tap to open its folder, long-press for actions. Folders in Android/data and Android/obb belong to apps and cannot be read on Android 11 and later.</string>
+    <string name="scan_failed">Scan failed: %1$s</string>
+
+    <!-- Scanning -->
+    <string name="scanning">Scanning %1$s</string>
+    <string name="scan_counts">%1$s files · %2$s</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Result -->
+    <string name="back">Back</string>
+    <string name="search">Search</string>
+    <string name="rescan">Scan again</string>
+    <string name="apparent_size">Apparent size</string>
+    <string name="color_by_age">Color by age</string>
+    <string name="close_scan">Close scan</string>
+    <string name="folder_summary">%1$s · %2$s</string>
+    <string name="tab_folders">Folders</string>
+    <string name="tab_types">Types</string>
+    <string name="tab_tools">Tools</string>
+    <string name="unreadable">Cannot be read</string>
+    <string name="unreadable_long">This folder cannot be read. On Android 11 and later the folders of other apps in Android/data and Android/obb are closed to every file manager.</string>
+    <string name="empty_folder">This folder is empty.</string>
+    <string name="types_hint">Tap a type to light up its files in the treemap.</string>
+    <string name="no_extension">(no extension)</string>
+    <string name="tools_scope">In %1$s</string>
+
+    <string name="age_day">today</string>
+    <string name="age_week">this week</string>
+    <string name="age_month">this month</string>
+    <string name="age_6months">6 months</string>
+    <string name="age_year">1 year</string>
+    <string name="age_2years">2 years</string>
+    <string name="age_older">older</string>
+
+    <string name="cat_video">Video</string>
+    <string name="cat_image">Image</string>
+    <string name="cat_audio">Audio</string>
+    <string name="cat_document">Document</string>
+    <string name="cat_archive">Archive</string>
+    <string name="cat_app">App</string>
+    <string name="cat_code">Code</string>
+    <string name="cat_data">Data</string>
+    <string name="cat_other">Other</string>
+
+    <!-- Actions -->
+    <string name="node_details">Size %1$s · on disk %2$s · changed %3$s</string>
+    <string name="open">Open</string>
+    <string name="open_folder">Open folder</string>
+    <string name="share">Share</string>
+    <string name="show_in_folder">Show in folder</string>
+    <string name="delete">Delete</string>
+    <string name="delete_title">Delete permanently?</string>
+    <string name="delete_question">%1$s (%2$s) will be deleted. Android has no trash for this, it cannot be undone.</string>
+    <string name="delete_failed">Some files could not be deleted.</string>
+    <string name="no_app_to_open">No app can open this file.</string>
+    <string name="clear">Clear</string>
+    <string name="select_all">Select all</string>
+    <string name="deselect_all">Deselect all</string>
+
+    <!-- Tools -->
+    <string name="tool_largest">Largest files</string>
+    <string name="tool_largest_desc">The 300 biggest files, wherever they are.</string>
+    <string name="tool_cleanup">Cleanup suggestions</string>
+    <string name="tool_cleanup_desc">Thumbnail caches, trashed photos, old installers, unfinished downloads and more.</string>
+    <string name="tool_duplicates">Duplicate files</string>
+    <string name="tool_duplicates_desc">Files with exactly the same content.</string>
+    <string name="tool_search">Search</string>
+    <string name="tool_search_desc">By name, size, age or type: *.mp4 &gt;100M older:1y</string>
+
+    <string name="cleanup_nothing">Nothing to suggest here. Tidy phone!</string>
+    <string name="cl_trashed">Media in the trash</string>
+    <string name="cl_trashed_desc">Photos and videos you deleted in the gallery. They are removed for good after 30 days anyway.</string>
+    <string name="cl_thumbnails">Thumbnail caches</string>
+    <string name="cl_thumbnails_desc">.thumbnails folders. The gallery makes them again when needed.</string>
+    <string name="cl_partial">Unfinished downloads</string>
+    <string name="cl_partial_desc">.crdownload, .part and temporary files left behind by downloads that never finished.</string>
+    <string name="cl_installers">App installers</string>
+    <string name="cl_installers_desc">APK files. Once an app is installed, its installer is not needed any more.</string>
+    <string name="cl_empty">Empty folders</string>
+    <string name="cl_empty_desc">Folders without a single file. They take no space but make clutter.</string>
+    <string name="cl_logs">Log files</string>
+    <string name="cl_logs_desc">.log files written by apps.</string>
+    <string name="cl_old_downloads">Old downloads</string>
+    <string name="cl_old_downloads_desc">Files in Download untouched for more than 90 days. Check before deleting.</string>
+    <string name="cl_messenger">Messenger media</string>
+    <string name="cl_messenger_desc">Photos, videos and voice notes from WhatsApp, Telegram and others. Check before deleting.</string>
+    <string name="cl_caches">Cache folders</string>
+    <string name="cl_caches_desc">Folders named cache outside the app area, often left by apps that are gone. Check before deleting.</string>
+    <string name="cl_videos">Large videos</string>
+    <string name="cl_videos_desc">Videos over 500 MB. Maybe they are backed up somewhere already?</string>
+
+    <string name="dup_min_size">Ignore files smaller than</string>
+    <string name="dup_find">Find duplicates</string>
+    <string name="dup_keep_one">Select all but one</string>
+    <string name="dup_none">No duplicates found.</string>
+    <string name="dup_summary">%1$s · %2$s can be freed</string>
+    <string name="dup_group">%1$d copies × %2$s · %3$s wasted</string>
+    <string name="warn_all_copies">Every copy of some files is selected: nothing of them would be left.</string>
+
+    <string name="search_help">Words match parts of names, * and ? are wildcards. Also: &gt;100M, &lt;1k, older:1y, newer:7d, ext:mp4,mkv, type:video|image|audio|document|archive|app, is:dir, path:whatsapp</string>
+
+    <plurals name="files">
+        <item quantity="one">%1$s file</item>
+        <item quantity="other">%1$s files</item>
+    </plurals>
+    <plurals name="items">
+        <item quantity="one">%1$d item</item>
+        <item quantity="other">%1$d items</item>
+    </plurals>
+    <plurals name="groups">
+        <item quantity="one">%1$d group</item>
+        <item quantity="other">%1$d groups</item>
+    </plurals>
+    <plurals name="results">
+        <item quantity="one">%1$d result</item>
+        <item quantity="other">%1$d results</item>
+    </plurals>
+    <plurals name="deleted">
+        <item quantity="one">%1$d item deleted.</item>
+        <item quantity="other">%1$d items deleted.</item>
+    </plurals>
+</resources>

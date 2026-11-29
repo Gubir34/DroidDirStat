@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">Tüm dosyalara erişim gerekli</string>
+    <string name="access_text">Her klasörü ölçebilmek için DroidDirStat\'ın tüm dosyaları okuma izni olmalı. Hiçbir şey telefondan çıkmaz: uygulamanın internet izni bile yok.</string>
+    <string name="grant_access">İzin ver</string>
+    <string name="scan">Tara</string>
+    <string name="scan_folder">Bir klasörü tara</string>
+    <string name="other_path">Başka klasör</string>
+    <string name="volume_usage">%2$s alanın %1$s kadarı dolu · %3$s boş</string>
+    <string name="home_hint">Treemap\'te bir kutuya dokunarak seç, çift dokunarak klasörünü aç, uzun basarak işlemleri gör. Android/data ve Android/obb içindeki klasörler uygulamalara aittir; Android 11 ve sonrasında okunamaz.</string>
+    <string name="scan_failed">Tarama başarısız: %1$s</string>
+
+    <string name="scanning">%1$s taranıyor</string>
+    <string name="scan_counts">%1$s dosya · %2$s</string>
+    <string name="cancel">İptal</string>
+
+    <string name="back">Geri</string>
+    <string name="search">Ara</string>
+    <string name="rescan">Yeniden tara</string>
+    <string name="apparent_size">Görünen boyut</string>
+    <string name="color_by_age">Yaşa göre renklendir</string>
+    <string name="close_scan">Taramayı kapat</string>
+    <string name="folder_summary">%1$s · %2$s</string>
+    <string name="tab_folders">Klasörler</string>
+    <string name="tab_types">Türler</string>
+    <string name="tab_tools">Araçlar</string>
+    <string name="unreadable">Okunamıyor</string>
+    <string name="unreadable_long">Bu klasör okunamıyor. Android 11 ve sonrasında Android/data ve Android/obb içindeki diğer uygulamaların klasörleri tüm dosya yöneticilerine kapalıdır.</string>
+    <string name="empty_folder">Bu klasör boş.</string>
+    <string name="types_hint">Bir türe dokun, dosyaları treemap\'te parlasın.</string>
+    <string name="no_extension">(uzantısız)</string>
+    <string name="tools_scope">%1$s içinde</string>
+
+    <string name="age_day">bugün</string>
+    <string name="age_week">bu hafta</string>
+    <string name="age_month">bu ay</string>
+    <string name="age_6months">6 ay</string>
+    <string name="age_year">1 yıl</string>
+    <string name="age_2years">2 yıl</string>
+    <string name="age_older">daha eski</string>
+
+    <string name="cat_video">Video</string>
+    <string name="cat_image">Resim</string>
+    <string name="cat_audio">Ses</string>
+    <string name="cat_document">Belge</string>
+    <string name="cat_archive">Arşiv</string>
+    <string name="cat_app">Uygulama</string>
+    <string name="cat_code">Kod</string>
+    <string name="cat_data">Veri</string>
+    <string name="cat_other">Diğer</string>
+
+    <string name="node_details">Boyut %1$s · diskte %2$s · değişim %3$s</string>
+    <string name="open">Aç</string>
+    <string name="open_folder">Klasörü aç</string>
+    <string name="share">Paylaş</string>
+    <string name="show_in_folder">Klasöründe göster</string>
+    <string name="delete">Sil</string>
+    <string name="delete_title">Kalıcı olarak silinsin mi?</string>
+    <string name="delete_question">%1$s (%2$s) silinecek. Burada çöp kutusu yok, geri alınamaz.</string>
+    <string name="delete_failed">Bazı dosyalar silinemedi.</string>
+    <string name="no_app_to_open">Bu dosyayı açabilecek uygulama yok.</string>
+    <string name="clear">Temizle</string>
+    <string name="select_all">Tümünü seç</string>
+    <string name="deselect_all">Seçimi kaldır</string>
+
+    <string name="tool_largest">En büyük dosyalar</string>
+    <string name="tool_largest_desc">Nerede olurlarsa olsunlar en büyük 300 dosya.</string>
+    <string name="tool_cleanup">Temizlik önerileri</string>
+    <string name="tool_cleanup_desc">Küçük resim önbellekleri, çöpteki fotoğraflar, eski kurulum dosyaları, yarım indirmeler ve dahası.</string>
+    <string name="tool_duplicates">Yinelenen dosyalar</string>
+    <string name="tool_duplicates_desc">İçeriği birebir aynı olan dosyalar.</string>
+    <string name="tool_search">Arama</string>
+    <string name="tool_search_desc">Ada, boyuta, yaşa ya da türe göre: *.mp4 &gt;100M older:1y</string>
+
+    <string name="cleanup_nothing">Burada önerilecek bir şey yok. Tertemiz telefon!</string>
+    <string name="cl_trashed">Çöpteki medya</string>
+    <string name="cl_trashed_desc">Galeride sildiğin fotoğraf ve videolar. Zaten 30 gün sonra kalıcı olarak silinirler.</string>
+    <string name="cl_thumbnails">Küçük resim önbellekleri</string>
+    <string name="cl_thumbnails_desc">.thumbnails klasörleri. Galeri gerektiğinde yeniden oluşturur.</string>
+    <string name="cl_partial">Yarım kalmış indirmeler</string>
+    <string name="cl_partial_desc">Hiç bitmeyen indirmelerden kalan .crdownload, .part ve geçici dosyalar.</string>
+    <string name="cl_installers">Uygulama kurulum dosyaları</string>
+    <string name="cl_installers_desc">APK dosyaları. Uygulama kurulduktan sonra kurulum dosyasına gerek kalmaz.</string>
+    <string name="cl_empty">Boş klasörler</string>
+    <string name="cl_empty_desc">Tek bir dosya bile içermeyen klasörler. Yer kaplamazlar ama dağınıklık yaparlar.</string>
+    <string name="cl_logs">Günlük dosyaları</string>
+    <string name="cl_logs_desc">Uygulamaların yazdığı .log dosyaları.</string>
+    <string name="cl_old_downloads">Eski indirmeler</string>
+    <string name="cl_old_downloads_desc">Download klasöründe 90 günden uzun süredir dokunulmamış dosyalar. Silmeden önce bak.</string>
+    <string name="cl_messenger">Mesajlaşma medyası</string>
+    <string name="cl_messenger_desc">WhatsApp, Telegram ve diğerlerinden gelen fotoğraf, video ve sesli mesajlar. Silmeden önce bak.</string>
+    <string name="cl_caches">Önbellek klasörleri</string>
+    <string name="cl_caches_desc">Uygulama alanı dışındaki cache adlı klasörler; çoğu zaman silinmiş uygulamalardan kalır. Silmeden önce bak.</string>
+    <string name="cl_videos">Büyük videolar</string>
+    <string name="cl_videos_desc">500 MB üstü videolar. Belki bir yerde yedekleri vardır?</string>
+
+    <string name="dup_min_size">Şundan küçük dosyaları atla</string>
+    <string name="dup_find">Yinelenenleri bul</string>
+    <string name="dup_keep_one">Biri hariç hepsini seç</string>
+    <string name="dup_none">Yinelenen dosya bulunamadı.</string>
+    <string name="dup_summary">%1$s · %2$s boşaltılabilir</string>
+    <string name="dup_group">%1$d kopya × %2$s · %3$s israf</string>
+    <string name="warn_all_copies">Bazı dosyaların tüm kopyaları seçili: hiçbiri kalmayacak.</string>
+
+    <string name="search_help">Kelimeler adın bir parçasıyla eşleşir, * ve ? joker karakterdir. Ayrıca: &gt;100M, &lt;1k, older:1y, newer:7d, ext:mp4,mkv, type:video|image|audio|document|archive|app, is:dir, path:whatsapp</string>
+
+    <plurals name="files">
+        <item quantity="one">%1$s dosya</item>
+        <item quantity="other">%1$s dosya</item>
+    </plurals>
+    <plurals name="items">
+        <item quantity="one">%1$d öğe</item>
+        <item quantity="other">%1$d öğe</item>
+    </plurals>
+    <plurals name="groups">
+        <item quantity="one">%1$d grup</item>
+        <item quantity="other">%1$d grup</item>
+    </plurals>
+    <plurals name="results">
+        <item quantity="one">%1$d sonuç</item>
+        <item quantity="other">%1$d sonuç</item>
+    </plurals>
+    <plurals name="deleted">
+        <item quantity="one">%1$d öğe silindi.</item>
+        <item quantity="other">%1$d öğe silindi.</item>
+    </plurals>
+</resources>
